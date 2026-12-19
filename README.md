@@ -42,22 +42,38 @@ In this case,
 Newton's method is applied to the polynomial 
 $p(z) = (z - z_0)(z - z_1) ... (z - z_{n-1})$
 The standard Newton-Raphson formula is
+
 $$z_{k+1}=z_{k}-\frac{p(z_{k})}{p^{\prime}(z_{k})}$$
+
 which for $p$ as defined above is:
+
 $$z_{k+1}=z_{k}-\frac{1}{\sum _{i=0}^{n}\frac{1}{z_{k}-z_{i}}}$$
 
+
 This simple form can be derived using logarithmic differentiation. Start by taking the natural logarithm of both sides of the polynomial's defining formula:
+
 $$p(z)=\prod _{i=0}^{n}(z-z_{i})$$
+
 $$\ln (p(z))=\ln \left(\prod _{i=0}^{n}(z-z_{i})\right)=\sum _{i=0}^{n}\ln (z-z_{i})$$
+
 By the chain rule,
+
 $$\frac{d}{dz}[\ln(p(z))] = \frac{p'(z)}{p(z)}$$
+
 but
+
 $$\frac{d}{dz}\left[\sum_{i=0}^{n}\ln(z-z_{i})\right] = \sum_{i=0}^{n}\frac{1}{z-z_{i}}$$
+
 so
+
 $$\frac{p^{\prime }(z)}{p(z)}=\sum_{i=0}^{n}\frac{1}{z-z_{i}}$$
+
 and therefore
+
 $$\frac{p(z)}{p^{\prime }(z)}=\frac{1}{\sum _{i=0}^{n}\frac{1}{z-z_{i}}}$$
+
 Substitute back into Newton's method formula gives
+
 $$z_{k+1}=z_{k}-\frac{1}{\sum _{i=0}^{n}\frac{1}{z_{k}-z_{i}}}$$
 
  

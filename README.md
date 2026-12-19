@@ -40,7 +40,7 @@ The ``/newton`` path also supports a more general form that allows you to specif
 
 In this case,
 Newton's method is applied to the polynomial 
-$$ p(z) = (z - z_0)(z - z_1) \dots (z - z_{n-1}) $$
+$$ p(z) = (z - z_0)(z - z_1) \ldots (z - z_{n-1}) $$
 The standard Newton-Raphson formula is
 $$z_{k+1}=z_{k}-\frac{p(z_{k})}{p^{\prime}(z_{k})}$$
 which for $p$ as defined above is:
